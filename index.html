@@ -1,13 +1,291 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/mgg.jpg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio - Manuel González</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel González Gamito</title><link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Portfolio de Manuel González Gamito: desarrollo full-stack, apps móviles, automatización y datos, contado como una media maratón.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="empresa">
+
+<header class="top">
+  <a class="logo" href="#salida">MGG<i>21K</i></a>
+  <div class="switch" role="group" aria-label="Qué buscas">
+    <span class="knob" aria-hidden="true"></span>
+    <button data-set="empresa" aria-pressed="true" data-en="Hiring">Empresa</button>
+    <button data-set="cliente" aria-pressed="false" data-en="Client">Cliente</button>
+    <button data-set="creador" aria-pressed="false" data-en="Maker">Creador</button>
+  </div>
+  <div class="top-right">
+    <button id="lang" aria-label="Cambiar idioma / Change language">EN</button>
+    <a class="m-e" href="cv/Manuel_Gonzalez_CV_Empresa.pdf" download data-en="Download CV">Descargar CV</a><a class="m-c" href="cv/Manuel_Gonzalez_CV_Cliente.pdf" download data-en="Download CV">Descargar CV</a><a class="m-k" href="cv/Manuel_Gonzalez_CV_Creador.pdf" download data-en="Download CV">Descargar CV</a><a class="skip" href="#meta" data-en="Contact ↓">Contacto ↓</a>
+  </div>
+</header>
+
+<main id="carrera">
+
+<!-- KM 0 -->
+<section class="hero" id="salida" data-km="Salida" data-km-en="Start">
+  <div class="name name-back" aria-hidden="true">MANUEL</div>
+  <img class="model m-e" src="img/foto.webp" alt="Manuel González con camisa y americana">
+  <img class="model m-c" src="img/foto-cliente.webp" alt="Manuel González con jersey beige de media cremallera">
+  <img class="model m-k" src="img/foto-creador.webp" alt="Manuel González con sudadera granate">
+  <h1 class="name name-front"><span class="sr">Manuel </span>GONZÁLEZ</h1>
+
+  <div class="pitch">
+    <p class="m-e" data-en="I build web apps <em>all the way to the finish line.</em>">Construyo aplicaciones <em>hasta cruzar la meta.</em></p>
+    <p class="m-c" data-en="Your idea, online and <em>running.</em>">Tu idea, publicada y <em>en marcha.</em></p>
+    <p class="m-k" data-en="I make things because <em>I can't sit still.</em>">Creo cosas porque <em>no sé estarme quieto.</em></p>
+    <a class="btn m-e" href="#experiencia" data-en="See my experience">Ver mi experiencia</a>
+    <a class="btn m-c" href="#servicios" data-en="What I can build for you">Qué puedo hacer por ti</a>
+    <a class="btn m-k" href="#taller" data-en="Play with my projects">Ver mis inventos</a>
+  </div>
+
+  <aside class="bib">
+    <em data-en="Half marathon · 21K">Media maratón · 21K</em>
+    <b><i class="m-e">01</i><i class="m-c">02</i><i class="m-k">03</i></b>
+    <strong class="m-e" data-en="Company">Empresa</strong><strong class="m-c" data-en="Client">Cliente</strong><strong class="m-k" data-en="Creator">Creador</strong>
+    <span class="m-e" data-en="Full-Stack · NTT Data">Full-Stack · NTT Data</span>
+    <span class="m-c" data-en="Web · Apps · Automation">Webs · Apps · Automatización</span>
+    <span class="m-k" data-en="Indie maker · Málaga Univ.">Creador · Univ. de Málaga</span>
+  </aside>
+
+</section>
+
+<div class="view" data-view="empresa">
+<section class="block summary" id="perfil" data-km="Perfil" data-km-en="Profile">
+  <div class="intro">
+    <h2 data-en="My profile <em>in 30 seconds</em>">Mi perfil <em>en 30 segundos</em></h2>
+    <p data-en="I'm a computer engineer. My focus today is full-stack development (interface, server, database and deployment), but it is not the only thing: I'm also into automation, data, cloud and security.">Soy ingeniero informático. Hoy mi foco es el desarrollo full-stack (interfaz, servidor, base de datos y despliegue), pero no es lo único: también me interesan la automatización, los datos, la nube y la seguridad.</p>
+    <ul><li><b data-en="Now">Hoy</b><span data-en="Full-Stack Software Engineer at NTT Data since October 2025.">Full-Stack Software Engineer en NTT Data, desde octubre de 2025.</span></li><li><b data-en="Studies">Formación</b><span data-en="BSc in Computer Engineering (University of Málaga) and a higher diploma in network systems.">Grado en Ingeniería Informática (Universidad de Málaga) y técnico superior en redes.</span></li><li><b data-en="Highlight">Logro</b><span data-en="Indra Award at the II Malackathon, with 65 teams competing.">Premio Indra en el II Malackathon, con 65 equipos en competición.</span></li><li><b data-en="Also open to">También abierto a</b><span data-en="Data and AI, automation, cloud and DevOps, systems and cybersecurity.">Datos e IA, automatización, cloud y DevOps, sistemas y ciberseguridad.</span></li></ul>
+  </div>
+</section>
+<section class="block exp" id="experiencia" data-km="Experiencia" data-km-en="Experience">
+  <header class="head"><h2 data-en="Professional <em>experience</em>">Experiencia <em>profesional</em></h2></header>
+  <ol class="jobs">
+    <li class="rv">
+      <div class="when"><time data-en="Mar 2026 – today">Mar 2026 – hoy</time><span>NTT Data</span></div>
+      <div>
+        <h3>Full-Stack Software Engineer</h3>
+        <p class="what" data-en="I develop and maintain the web applications an organisation's teams use day to day, from the screen to the server.">Desarrollo y mantengo aplicaciones web de uso diario en la empresa, desde la pantalla hasta el servidor.</p>
+        <ul>
+          <li data-en="Build and maintain more than 10 web applications and 40 widgets (small embeddable modules) with Vue.js, React and Java Spring Boot.">Creación y mantenimiento de más de 10 aplicaciones web y 40 widgets (módulos pequeños integrables) con Vue.js, React y Java Spring Boot.</li>
+          <li data-en="Connect them with more than 20 REST endpoints and secure sign-in with MSAL and JWT.">Conexión con más de 20 endpoints REST e inicio de sesión seguro con MSAL y JWT.</li>
+          <li data-en="Automated deployment to Red Hat OpenShift with Jenkins pipelines; starting the migration to AWS.">Despliegue automatizado en Red Hat OpenShift con pipelines de Jenkins; inicio de la migración a AWS.</li>
+          <li data-en="Agile team with daily stand-ups and Git Flow.">Equipo ágil con reuniones diarias y Git Flow.</li>
+        </ul>
+        <p class="tags">Vue.js · React · Java Spring Boot · OpenShift · Jenkins</p>
+      </div>
+    </li>
+    <li class="rv">
+      <div class="when"><time data-en="Oct 2025 – Mar 2026">Oct 2025 – Mar 2026</time><span>NTT Data</span></div>
+      <div>
+        <h3 data-en="Backend developer">Desarrollador backend</h3>
+        <p class="what" data-en="Server side and databases: the part that stores and serves the information.">La parte del servidor y las bases de datos: la que guarda y entrega la información.</p>
+        <ul>
+          <li data-en="Developed more than 15 REST endpoints in .NET.">Desarrollo de más de 15 endpoints REST en .NET.</li>
+          <li data-en="Optimised key SQL queries, cutting their response time by about 30%.">Optimización de consultas SQL clave, con un tiempo de respuesta un 30% menor.</li>
+          <li data-en="Integrated cloud deployments on Microsoft Azure.">Integración de despliegues en Microsoft Azure.</li>
+        </ul>
+        <p class="tags">.NET · C# · SQL · Azure</p>
+      </div>
+    </li>
+    <li class="rv">
+      <div class="when"><time>2021</time><span>Servinform</span></div>
+      <div>
+        <h3 data-en="Systems & automation administrator">Administrador de sistemas y automatización</h3>
+        <p class="what" data-en="Keeping servers running and removing repetitive manual work.">Mantener los servidores en marcha y quitar trabajo manual repetitivo.</p>
+        <ul>
+          <li data-en="Scripts that saved about 5 hours of manual work a week.">Scripts que ahorraban unas 5 horas de trabajo manual a la semana.</li>
+          <li data-en="Helped configure and secure servers.">Apoyo en la configuración y seguridad de servidores.</li>
+          <li data-en="Technical support, system testing and documentation.">Soporte técnico, pruebas de sistemas y documentación.</li>
+        </ul>
+        <p class="tags" data-en="Scripting · Support · Documentation">Scripting · Soporte · Documentación</p>
+      </div>
+    </li>
+  </ol>
+</section>
+<section class="block reco" id="recomendacion" data-km="Opiniones" data-km-en="Reviews">
+  <header class="head"><h2 data-en="What they <em>say</em>">Lo que <em>dicen</em></h2></header>
+  <figure class="rv">
+    <blockquote>
+      <p data-en="I was lucky to have Manuel on the team during his internship, and it truly was a great decision.">He tenido la suerte de contar con Manuel en el equipo durante su etapa como becario, y la verdad es que ha sido un auténtico acierto.</p>
+      <p data-en="Technically, he has a very solid foundation and develops with real ease. He learns fast, understands requirements very well and turns them into clean, well thought-out solutions. It is a pleasure to work with someone who does not just code, but cares about doing things right.">A nivel técnico, tiene muy buena base y mucha soltura desarrollando. Aprende rápido, entiende muy bien los requisitos y es capaz de traducirlos en soluciones limpias y bien planteadas. Da gusto trabajar con alguien que no solo programa, sino que se preocupa por hacer las cosas bien.</p>
+      <p data-en="But what I want to highlight most is his attitude. He is always ready to help, take on new challenges and step out of his comfort zone to keep growing. He is responsible, consistent and brings a great atmosphere to the team.">Pero si algo quiero destacar especialmente es su actitud. Siempre está dispuesto a ayudar, a asumir nuevos retos y a salir de su zona de confort para seguir creciendo. Es responsable, constante y aporta muy buen ambiente al equipo.</p>
+      <p data-en="Honestly, he is one of those people any team would want. I am sure a very promising career awaits him.">Sinceramente, es de esas personas que cualquier equipo querría tener dentro. Estoy segura de que le espera un futuro profesional muy prometedor.</p>
+    </blockquote>
+    <figcaption><b>Francis Pineda</b><span>AI Solutions Engineer · Technical Lead</span>
+      <span data-en="Supervised Manuel directly · 18 February 2026">Supervisaba directamente a Manuel · 18 de febrero de 2026</span>
+      <a href="https://www.linkedin.com/in/manuglezg" target="_blank" rel="noopener" data-en="Recommendation on LinkedIn ↗">Recomendación en LinkedIn ↗</a></figcaption>
+  </figure>
+</section>
+<section class="block work" id="proyectos" data-km="Proyectos" data-km-en="Projects">
+  <header class="head"><h2 data-en="Side <em>projects</em>">Proyectos <em>propios</em></h2><p data-en="Click a project to see what it does and what it uses.">Pulsa un proyecto para ver qué hace y con qué está hecho.</p></header>
+  <div class="grid" data-cards="extra,nestly,fintech,shell" data-more-es="Y hay más en camino. Pregúntame por ellos." data-more-en="And more on the way. Ask me about them."></div>
+</section>
+<section class="block hack" id="premio" data-km="Premio" data-km-en="Award">
+  <div class="rv">
+    <h2 data-en="Indra Award <em>at Malackathon</em>">Premio Indra <em>en el Malackathon</em></h2>
+    <p data-en="On 17 October 2025 the University of Málaga's School of Computer Engineering held its second Malackathon: 250 students in 65 teams building digital tools for mental-health professionals in Spain.">El 17 de octubre de 2025, la Escuela de Informática de la Universidad de Málaga celebró su segundo Malackathon: 250 estudiantes en 65 equipos creando herramientas digitales para los profesionales de la salud mental en España.</p>
+    <ol class="path">
+      <li><b data-en="The challenge">El reto</b><span data-en="Analyse and visualise data on primary hospital diagnoses in mental health, on infrastructure provided by Oracle.">Analizar y visualizar datos de diagnósticos hospitalarios de salud mental, sobre infraestructura de Oracle.</span></li>
+      <li><b data-en="What we built">Lo que hicimos</b><span data-en="We cleaned over 100,000 records with Python and Pandas and built an AI solution that classifies patients by disease and predicts outcomes, with about 85% accuracy.">Limpiamos más de 100.000 registros con Python y Pandas y creamos una solución de IA que clasifica pacientes por enfermedad y hace predicciones, con un 85% de acierto aproximado.</span></li>
+      <li><b data-en="The result">El resultado</b><span data-en="We won the Indra prize, for a robust, transparent and ethical use of AI.">Ganamos el premio de Indra, por un uso robusto, transparente y ético de la IA.</span></li>
+    </ol>
+    <a class="btn" href="https://www.catedrainnovacion.uma.es/noticias/ii-malackathon-uma-salud-mental/" target="_blank" rel="noopener" data-en="Read the news ↗">Leer la noticia ↗</a>
+  </div>
+  <figure class="rv">
+    <img src="img/hack-equipo.webp" alt="El equipo tras el II Malackathon, junto a los carteles de los patrocinadores" loading="lazy">
+    <img src="img/hack-programando.webp" alt="El equipo programando durante el II Malackathon" loading="lazy">
+    <img src="img/hack-grupo.webp" alt="Foto de grupo de participantes y organización del II Malackathon" loading="lazy">
+    <img src="img/hack-salon.webp" alt="Salón de actos durante el II Malackathon" loading="lazy">
+  </figure>
+</section>
+<section class="block train" id="formacion" data-km="Formación" data-km-en="Skills">
+  <header class="head"><h2 data-en="Skills <em>& education</em>">Tecnologías <em>y formación</em></h2><p data-en="What I work with, grouped by what it is for.">Con qué trabajo, agrupado según para qué sirve.</p></header>
+  <div class="skills"><div class="rv"><h3 data-en="Languages">Lenguajes</h3><p data-en="What I write code in">Con lo que escribo código</p><ul><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>C#</li><li>Python</li><li>SQL</li><li>C</li><li>C++</li><li>Haskell</li><li>Ensamblador</li></ul></div><div class="rv"><h3 data-en="Frontend & mobile">Interfaz y móvil</h3><p data-en="What people see and touch">Lo que se ve y se toca</p><ul><li>React</li><li>Vue.js</li><li>Next.js</li><li>React Native / Expo</li><li>HTML5</li><li>CSS3</li><li>Diseño responsive</li></ul></div><div class="rv"><h3 data-en="Backend & APIs">Servidor y APIs</h3><p data-en="The logic behind">La lógica que hay detrás</p><ul><li>Java Spring Boot</li><li>.NET</li><li>Node.js</li><li>APIs REST</li><li>Microservicios</li><li>Swagger</li><li>MSAL</li><li>JWT</li></ul></div><div class="rv"><h3 data-en="Data">Datos</h3><p data-en="Store, clean and analyse">Guardar, limpiar y analizar</p><ul><li>SQL Server</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Supabase</li><li>Pandas</li><li>Limpieza de datos</li><li>Optimización de consultas</li><li>CSV · JSON · Excel</li></ul></div><div class="rv"><h3 data-en="Cloud & delivery">Nube y entrega</h3><p data-en="Getting it to users">Que llegue al usuario</p><ul><li>Azure</li><li>Red Hat OpenShift</li><li>Jenkins</li><li>CloudBees</li><li>Git · Git Flow</li><li>GitHub</li><li>JFrog Artifactory</li><li>PowerShell</li><li>Shell / Bash</li></ul></div><div class="rv"><h3 data-en="AI & ways of working">IA y forma de trabajar</h3><p data-en="Day-to-day tools">Herramientas del día a día</p><ul><li>APIs de IA generativa</li><li>Claude Code</li><li>Jira</li><li>Metodología ágil</li><li>VMware</li></ul></div></div>
+  <p class="basics rv" data-en="<b>Working knowledge:</b> AWS, Docker, Linux and Windows administration, networking, cybersecurity, Unity and Figma."><b>Nociones:</b> AWS, Docker, administración de Linux y Windows, redes, ciberseguridad, Unity y Figma.</p>
+  <div class="cols">
+    <div class="rv">
+      <h3 data-en="Education">Formación</h3>
+      <p><b data-en="BSc Computer Engineering">Grado en Ingeniería Informática</b><br><span data-en="University of Málaga · 2021–2026">Universidad de Málaga · 2021–2026</span></p>
+      <p><b data-en="Higher Technician in Network Systems Administration">Técnico Superior en Administración de Sistemas en Red</b><br>Punta del Verde · 2019–2021</p>
+    </div>
+    <div class="rv">
+      <h3 data-en="Certificates">Certificados</h3>
+      <p>Google Cybersecurity (2025)<br><span data-en="AI training, CodeUnited – EIT (2026)">Inteligencia Artificial, CodeUnited – EIT (2026)</span><br>SQL · Udemy (2026)<br>C# · Udemy (2025)<br>Google init.g() (2025)<br>Business Creation · Santander X (2025)</p>
+    </div>
+    <div class="rv">
+      <h3 data-en="Languages">Idiomas</h3>
+      <p data-en="Spanish: native<br>English: B2 Cambridge<br>French: A2<br>Chinese: HSK 1">Español: nativo<br>Inglés: B2 Cambridge<br>Francés: A2<br>Chino: HSK 1</p>
+    </div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="cliente">
+<section class="block summary" id="negocio" data-km="Tu idea" data-km-en="Your idea">
+  <div class="intro">
+    <h2 data-en="Your business, <em>up and running</em>">Tu negocio, <em>en marcha</em></h2>
+    <p data-en="If you have a business or an idea and need the technical side, that's my part. I build websites so people find and contact you, mobile apps, and programs that take repetitive work off your plate. You always talk straight to the person coding it.">Si tienes un negocio o una idea y te falta la parte técnica, esa la pongo yo. Hago webs para que te encuentren y te escriban, apps para el móvil y programas que te quitan tareas repetitivas. Hablas siempre directamente con quien lo programa, sin intermediarios.</p>
+    <ul><li><b data-en="Clear">Claro</b><span data-en="I explain every decision in plain words: the options, what I recommend and why. You choose knowing what you are choosing.">Te explico cada decisión con palabras normales: qué opciones hay, cuál te recomiendo y por qué. Tú decides sabiendo lo que eliges.</span></li><li><b data-en="Complete">Completo</b><span data-en="No need to coordinate several people: I handle design, code, database and launch.">No tienes que coordinar a varias personas: me encargo del diseño, la programación, la base de datos y de dejarlo publicado.</span></li><li><b data-en="Proven">Probado</b><span data-en="I have done what I offer: my own sites and apps are live and you can try them below.">Lo que ofrezco ya lo he hecho: tengo webs y apps propias funcionando que puedes abrir y probar más abajo.</span></li></ul>
+  </div>
+</section>
+<section class="block serv" id="servicios" data-km="Servicios" data-km-en="Services">
+  <header class="head"><h2 data-en="What I can <em>do for you</em>">Qué puedo <em>hacer por ti</em></h2></header>
+  <ul class="offer">
+    <li class="rv"><h3 data-en="Business websites">Webs para tu negocio</h3><p data-en="A site that explains what you do and gets people to contact you: presentation, catalogue and contact, fast and mobile-friendly.">Una web que explica qué haces y consigue que te escriban: presentación, catálogo y contacto, rápida y adaptada a móvil.</p><p class="tags">HTML · CSS · JavaScript</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Webs%20para%20tu%20negocio" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="Custom web apps">Aplicaciones web a medida</h3><p data-en="When a spreadsheet is not enough: users, forms, lists and a dashboard, backed by a database.">Cuando una hoja de cálculo se queda corta: usuarios, formularios, listados y un panel, con los datos en una base de datos.</p><p class="tags">React · Next.js · Vue.js</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Aplicaciones%20web%20a%20medida" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="Mobile apps">Apps móviles</h3><p data-en="Your idea as a phone app, from the screens to publishing it on Google Play.">Tu idea convertida en app para el móvil, desde las pantallas hasta publicarla en Google Play.</p><p class="tags">React Native · Expo</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Apps%20móviles" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="Task automation">Automatización de tareas</h3><p data-en="If you repeat the same manual steps every week, a program can probably do them for you.">Si cada semana repites los mismos pasos a mano, probablemente un programa pueda hacerlos por ti.</p><p class="tags">Python · PowerShell · Shell</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Automatización%20de%20tareas" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="Data cleaning">Limpieza y unificación de datos</h3><p data-en="Spreadsheets and databases with duplicates and mixed formats, turned into one reliable source.">Excels y bases de datos con duplicados y formatos distintos, convertidos en una sola fuente fiable.</p><p class="tags">Python · Pandas · SQL</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Limpieza%20y%20unificación%20de%20datos" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="APIs & integrations">APIs e integraciones</h3><p data-en="Making your tools talk: connecting your site with email, a database or other services.">Que tus herramientas se hablen entre sí: conectar tu web con correo, base de datos u otros servicios.</p><p class="tags">REST · Node.js · .NET</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=APIs%20e%20integraciones" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="Secure user sign-in">Acceso de usuarios seguro</h3><p data-en="Sign-up and login so each person only sees what they should.">Registro e inicio de sesión para que cada persona vea solo lo que le corresponde.</p><p class="tags">MSAL · JWT</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Acceso%20de%20usuarios%20seguro" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="Slow site or query">Web o consulta lenta</h3><p data-en="I review what you have, find the bottleneck and improve it.">Reviso lo que ya tienes, encuentro dónde se atasca y lo mejoro.</p><p class="tags">SQL · rendimiento</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Web%20o%20consulta%20lenta" data-en="I'm interested →">Me interesa →</a></li>
+    <li class="rv"><h3 data-en="AI features">Funciones con IA</h3><p data-en="Adding generative-AI features to your product, where they truly help.">Añadir a tu producto funciones apoyadas en IA generativa, donde de verdad aporten.</p><p class="tags">APIs de IA generativa</p>
+      <a href="mailto:manuelgonzga.2016@gmail.com?subject=Funciones%20con%20IA" data-en="I'm interested →">Me interesa →</a></li>
+  </ul>
+</section>
+<section class="block process" id="proceso" data-km="Proceso" data-km-en="Process">
+  <header class="head"><h2 data-en="How we'd <em>work</em>">Cómo <em>trabajaríamos</em></h2><p data-en="Four stretches, like a race. In each one you know what I do, what I need from you and what you get.">Cuatro tramos, como en una carrera. En cada uno sabes qué hago yo, qué necesito de ti y qué te llevas.</p></header>
+  <ol><li class="rv"><i>KM 1</i><h3 data-en="We talk">Hablamos</h3><p data-en="A first chat to understand the problem, who will use it and what you want to achieve.">Una primera conversación para entender qué problema quieres resolver, quién va a usarlo y qué esperas conseguir.</p><dl><dt data-en="Your part">Tu parte</dt><dd data-en="Tell me the idea and show me examples you like. No technical knowledge needed.">Me cuentas la idea y me enseñas ejemplos que te gusten. No hace falta saber nada técnico.</dd><dt data-en="You get">Recibes</dt><dd data-en="My questions and a first view on where to start.">Mis preguntas y una primera opinión sobre por dónde empezar.</dd></dl></li><li class="rv"><i>KM 2</i><h3 data-en="Proposal">Propuesta</h3><p data-en="I put it in writing so there are no surprises: what is in, what is out, timing and price.">Lo pongo por escrito para que no haya sorpresas: qué incluye, qué queda fuera, plazos y precio.</p><dl><dt data-en="Your part">Tu parte</dt><dd data-en="Review it, ask and request changes before we start.">La revisas con calma, preguntas y pides cambios antes de empezar.</dd><dt data-en="You get">Recibes</dt><dd data-en="A clear document with scope, dates and price.">Un documento claro con alcance, fechas y precio.</dd></dl></li><li class="rv"><i>KM 3</i><h3 data-en="Building">Construcción</h3><p data-en="I work in parts, most important first, showing you versions you can already use.">Trabajo por partes, empezando por lo más importante, y te voy enseñando versiones que ya se pueden usar.</p><dl><dt data-en="Your part">Tu parte</dt><dd data-en="Try each version and tell me what to change. Send texts, photos and logo.">Pruebas cada versión y me dices qué cambiarías. Me pasas textos, fotos y logotipo.</dd><dt data-en="You get">Recibes</dt><dd data-en="Progress you can open on your phone.">Avances que puedes abrir desde tu móvil.</dd></dl></li><li class="rv"><i>KM 4</i><h3 data-en="Launch">Publicación</h3><p data-en="I put it live on the web or app store and we check together that everything works.">Lo dejo funcionando en internet o en la tienda de apps y comprobamos juntos que todo responde.</p><dl><dt data-en="Your part">Tu parte</dt><dd data-en="Give the go-ahead and start using it.">Das el visto bueno y empiezas a usarlo.</dd><dt data-en="You get">Recibes</dt><dd data-en="The product running and a walkthrough of how to use it.">El producto en marcha y una explicación de cómo manejarlo.</dd></dl></li></ol>
+</section>
+<section class="block work" id="ejemplos" data-km="Ejemplos" data-km-en="Samples">
+  <header class="head"><h2 data-en="Sample <em>work</em>">Trabajos <em>de ejemplo</em></h2><p data-en="Click one to see what it does and what it uses.">Pulsa uno para ver qué hace y con qué está hecho.</p></header>
+  <div class="grid" data-cards="solra,extra,nestly,poopit" data-more-es="El siguiente puede ser el tuyo." data-more-en="The next one could be yours."></div>
+</section>
+<section class="block reco" id="opinion" data-km="Opinión" data-km-en="Review">
+  <header class="head"><h2 data-en="What they <em>say</em>">Lo que <em>dicen</em></h2></header>
+  <figure class="rv">
+    <blockquote>
+      <p data-en="I knew exactly how I wanted SOLRA to feel, but not how to turn it into a website. Manuel listened to the idea, asked what was needed and turned it into something with a character of its own.">Tenía muy claro cómo quería que se sintiera SOLRA, pero no sabía cómo llevarlo a una web. Manuel escuchó la idea, preguntó lo necesario y la convirtió en algo con personalidad propia.</p>
+      <p data-en="It does not look like just another shop: you can tell there is drawing, ink and a story behind it, and that is exactly what makes a brand memorable.">No parece una tienda más: se nota que detrás hay dibujo, tinta y una historia, y eso es justo lo que hace que una marca se recuerde.</p>
+      <p data-en="The shirts look good, details included, and ordering one is as simple as opening a chat. Everything is designed so visitors never get lost.">Las camisetas se ven bien, con sus detalles, y pedir una es tan sencillo como abrir un chat. Todo está pensado para que quien entra no se pierda.</p>
+      <p data-en="Working together was easy. Things were explained without jargon, progress was shown along the way and every change was looked after until it matched what I had imagined.">Trabajar juntos fue fácil. Explicaba las cosas sin tecnicismos, iba enseñando avances y estuvo pendiente de cada cambio hasta que quedó como lo imaginaba.</p>
+    </blockquote>
+    <figcaption><b>SOLRA</b><span data-en="T-shirt brand">Marca de camisetas</span></figcaption>
+  </figure>
+</section>
+</div>
+<div class="view" data-view="creador">
+<section class="block summary" id="taller" data-km="Taller" data-km-en="Workshop">
+  <div class="intro">
+    <h2 data-en="My <em>workshop</em>">Mi <em>taller</em></h2>
+    <p data-en="This is where my ideas take shape, my own and other people's. I listen to what's needed, sketch it, code it and publish it. Each project lets me try new tech and learn things I carry into the next one.">Aquí es donde las ideas toman forma, las mías y las de otros. Escucho lo que hace falta, lo dibujo, lo programo y lo publico. Cada proyecto me sirve para probar tecnologías nuevas y aprender cosas que me llevo al siguiente.</p>
+    <ul><li><b data-en="Apps">Apps</b><span data-en="Built with React Native: tracking expenses, focusing or keeping a health diary. Each started as something I wanted.">Hechas con React Native: controlar gastos, concentrarse o llevar un diario de salud. Nacen de algo que me apetecía tener.</span></li><li><b data-en="Sites">Webs</b><span data-en="From highly visual pages to a site with a database, reviews and articles.">Desde páginas muy visuales hasta una web con base de datos, opiniones y artículos.</span></li><li><b data-en="Experiments">Experimentos</b><span data-en="Things built to learn how something works inside, like a command interpreter or a trading strategy.">Cosas para aprender por dentro cómo funciona algo, como un intérprete de comandos o una estrategia de trading.</span></li></ul>
+  </div>
+</section>
+<section class="block work" id="inventos" data-km="Inventos" data-km-en="Makes">
+  <header class="head"><h2 data-en="What I <em>invent</em>">Lo que <em>invento</em></h2><p data-en="Click any of them to see what it does and what it uses.">Pulsa cualquiera para ver qué hace y con qué está hecho.</p></header>
+  <div class="grid" data-cards="solra,extra,nestly,fintech,shell,space,poopit" data-more-es="Y lo que esté cocinando ahora." data-more-en="And whatever I am cooking now."></div>
+</section>
+<section class="block life" id="fuera" data-km="Fuera" data-km-en="Off duty">
+  <header class="head"><h2 data-en="When I close <em>the laptop</em>">Cuando cierro <em>el portátil</em></h2><p data-en="Six things I like.">Seis cosas que me gustan.</p></header>
+  <ol><li class="rv"><figure><img src="img/yo-correr.webp" alt="" loading="lazy"></figure><h3 data-en="Running">Correr</h3><p data-en="I train for a half marathon now and then. I like having a goal and watching it get closer.">Preparo alguna media maratón de vez en cuando. Me gusta tener una meta y ver cómo me acerco.</p></li><li class="rv"><figure><img src="img/yo-entrenar.webp" alt="" loading="lazy"></figure><h3 data-en="Staying fit">Cuidarme</h3><p data-en="Working out and living healthily gives me energy for everything else.">Entrenar y llevar una vida sana me da energía para todo lo demás.</p></li><li class="rv"><figure><img src="img/yo-leer.webp" alt="" loading="lazy"></figure><h3 data-en="Reading">Leer</h3><p data-en="There is always a book on the go. My favourite way to unwind and learn.">Siempre hay un libro a medias. Es mi forma favorita de desconectar y aprender.</p></li><li class="rv"><figure><img src="img/yo-viajar.webp" alt="" loading="lazy"></figure><h3 data-en="Travelling">Viajar</h3><p data-en="New places and cultures change how I see things.">Conocer sitios y culturas distintas me cambia la forma de mirar las cosas.</p></li><li class="rv"><figure><img src="img/yo-comer.webp" alt="" loading="lazy"></figure><h3 data-en="Trying food">Probar cocinas</h3><p data-en="Travelling or not, I go for dishes I have never tried.">Cuando viajo, y cuando no, me lanzo a platos que no conozco.</p></li><li class="rv"><figure><img src="img/yo-idiomas.webp" alt="" loading="lazy"></figure><h3 data-en="Languages">Los idiomas</h3><p data-en="I speak English, have some French and have dipped into Chinese.">Hablo inglés, tengo base de francés y me he asomado al chino.</p></li></ol>
+</section>
+</div>
+
+<section class="finish" id="meta" data-km="Contacto" data-km-en="Contact">
+  <div class="flag" aria-hidden="true"></div>
+  <h2 data-en="You made it<br><em>to the finish.</em>">Has llegado<br><em>a la meta.</em></h2>
+  <p class="m-e" data-en="If my profile fits your team, let's talk.">Si mi perfil encaja en tu equipo, hablemos.</p>
+  <p class="m-c" data-en="Tell me what you need, however rough the idea.">Cuéntame qué necesitas, aunque la idea esté verde.</p>
+  <p class="m-k" data-en="Try something of mine and tell me what you think.">Prueba algo mío y dime qué te parece.</p>
+  <a class="btn cv m-e" href="cv/Manuel_Gonzalez_CV_Empresa.pdf" download data-en="Download my CV (PDF, Spanish)">Descargar mi CV (PDF)</a><a class="btn cv m-c" href="cv/Manuel_Gonzalez_CV_Cliente.pdf" download data-en="Download my CV (PDF, Spanish)">Descargar mi CV (PDF)</a><a class="btn cv m-k" href="cv/Manuel_Gonzalez_CV_Creador.pdf" download data-en="Download my CV (PDF, Spanish)">Descargar mi CV (PDF)</a>
+  <h3 class="pick" data-en="Collect your medal">Recoge tu medalla</h3>
+  <div class="podium">
+    <a class="place gold m-e" href="mailto:manuelgonzga.2016@gmail.com?subject=Oferta%20de%20trabajo">
+      <span class="medal" aria-hidden="true"><i class="band"></i><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span></span>
+      <span class="step"><b data-en="Hire me">Contrátame</b><span data-en="Email me the role">Mándame la oferta</span><i aria-hidden="true">1</i></span></a>
+    <a class="place gold m-c" href="mailto:manuelgonzga.2016@gmail.com?subject=Proyecto">
+      <span class="medal" aria-hidden="true"><i class="band"></i><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 4 10c-1 1-1 2-1 2H9s0-1-1-2a6 6 0 0 1 4-10z"/></svg></span></span>
+      <span class="step"><b data-en="Start a project">Encárgame algo</b><span data-en="Tell me your idea">Cuéntame tu idea</span><i aria-hidden="true">1</i></span></a>
+    <a class="place gold m-k" href="#inventos">
+      <span class="medal" aria-hidden="true"><i class="band"></i><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 2 6 6 5 11H7C6 9 8 5 12 3zM7 12l-3 3v3l3-2M17 12l3 3v3l-3-2M10 17l2 4 2-4M12 8v2"/></svg></span></span>
+      <span class="step"><b data-en="Try my stuff">Prueba mis cosas</b><span data-en="Pick one">Elige un invento</span><i aria-hidden="true">1</i></span></a>
+    <a class="place silver" href="tel:+34656668616">
+      <span class="medal" aria-hidden="true"><i class="band"></i><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span></span>
+      <span class="step"><b data-en="Call me">Llámame</b><span>656 66 86 16</span><i aria-hidden="true">2</i></span></a>
+    <a class="place bronze" href="https://www.linkedin.com/in/manuglezg" target="_blank" rel="noopener">
+      <span class="medal" aria-hidden="true"><i class="band"></i><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10v8M6 6v.5M11 18v-8M11 13c1-4 7-4 7 0v5"/></svg></span></span>
+      <span class="step"><b data-en="LinkedIn">LinkedIn</b><span data-en="Let's connect">Conectemos</span><i aria-hidden="true">3</i></span></a>
+  </div>
+  <footer>
+    <a href="tel:+34656668616">+34 656 66 86 16</a>
+    <a href="mailto:manuelgonzga.2016@gmail.com">manuelgonzga.2016@gmail.com</a>
+    <a href="https://www.linkedin.com/in/manuglezg" target="_blank" rel="noopener">linkedin.com/in/manuglezg</a>
+  </footer>
+</section>
+</main>
+
+<nav class="race" aria-label="Recorrido">
+  <output id="km">0,0 <small>km</small></output>
+  <div class="road"><div class="done"></div><div class="runner" aria-hidden="true"></div><div id="marks"></div></div>
+</nav>
+
+<dialog id="tour" aria-labelledby="tour-title"></dialog>
+<dialog id="gate" class="grain" tabindex="-1" autofocus aria-labelledby="gate-title">
+  <p class="kicker" data-en="Manuel González · before the start">Manuel González · antes de la salida</p>
+  <h2 id="gate-title" data-en="Pick your <em>bib</em>">Elige tu <em>dorsal</em></h2>
+  <div class="line">
+    <button type="button" class="pin-bib" data-go="empresa"><em data-en="Half marathon · 21K">Media maratón · 21K</em><b>01</b><strong data-en="Company">Empresa</strong><span data-en="I am hiring">Busco a alguien para mi equipo</span><small data-en="Experience, projects and education">Experiencia, proyectos y formación</small></button>
+    <button type="button" class="pin-bib" data-go="cliente"><em data-en="Half marathon · 21K">Media maratón · 21K</em><b>02</b><strong data-en="Client">Cliente</strong><span data-en="I have a project or idea">Tengo un proyecto o una idea</span><small data-en="Services, process and samples">Servicios, cómo trabajo y ejemplos</small></button>
+    <button type="button" class="pin-bib" data-go="creador"><em data-en="Half marathon · 21K">Media maratón · 21K</em><b>03</b><strong data-en="Explore">Explorar</strong><span data-en="Just looking around">Solo quiero curiosear</span><small data-en="My creations and hobbies">Mis inventos y mis aficiones</small></button>
+  </div>
+  <p class="hint" data-en="You can switch at any time, up top.">Puedes cambiar cuando quieras, arriba.</p>
+</dialog>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="main.js"></script>
+</body>
 </html>
